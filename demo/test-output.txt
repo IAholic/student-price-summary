@@ -1,0 +1,15 @@
+test_daily_changes (test_analysis.CalcTests.test_daily_changes) ... ok
+test_drawdown_when_always_rising (test_analysis.CalcTests.test_drawdown_when_always_rising) ... ok
+test_max_drawdown (test_analysis.CalcTests.test_max_drawdown) ... ok
+test_moving_average (test_analysis.CalcTests.test_moving_average) ... ok
+test_bad_number (test_analysis.CsvTests.test_bad_number) ... ok
+test_duplicate_date (test_analysis.CsvTests.test_duplicate_date) ... ok
+test_missing_column (test_analysis.CsvTests.test_missing_column) ... ok
+test_sorts_by_date (test_analysis.CsvTests.test_sorts_by_date) ... ok
+test_sample_files (test_analysis.RealDataTests.test_sample_files) ... ok
+test_svg_written (test_analysis.RealDataTests.test_svg_written) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
